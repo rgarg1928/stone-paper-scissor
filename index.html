@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stone Paper Scissors Game</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./favicon.jpg">
+</head>
+<body>
+    <div class="confetti-container" id="confetti-container"></div>
+    
+    <div class="game-mode-selector" id="game-mode-selector">
+        <h1>Select Game Mode</h1>
+        <div class="mode-options">
+            <button id="single-player-btn" class="mode-btn">
+                <img src="https://img.icons8.com/ios-filled/100/000000/computer.png" alt="Computer">
+                <span>vs Computer</span>
+            </button>
+            <button id="multiplayer-btn" class="mode-btn">
+                <img src="./image.png" alt="Multiplayer">
+                <span>2 Players</span>
+            </button>
+        </div>
+    </div>
+    
+    <div class="container" id="game-container" style="display: none;">
+        <h1 class="title animate__animated animate__bounceIn">Stone Paper Scissors</h1>
+        
+        <div class="player-turn" id="player-turn">
+            <p>Player 1's Turn</p>
+        </div>
+        
+        <div class="score-board animate__animated animate__fadeIn">
+            <div class="score" id="player1-score">
+                <p>Player 1</p>
+                <span id="player1-score-value">0</span>
+            </div>
+            <div class="score" id="player2-score">
+                <p id="player2-label">Computer</p>
+                <span id="player2-score-value">0</span>
+            </div>
+        </div>
+        
+        <div class="result">
+            <p>Make your move!</p>
+        </div>
+        
+        <div class="choices animate__animated animate__fadeInUp">
+            <button class="choice-btn" id="stone">
+                <img src="https://img.icons8.com/ios-filled/100/000000/rock.png" alt="Stone">
+            </button>
+            <button class="choice-btn" id="paper">
+                <img src="https://img.icons8.com/ios-filled/100/000000/paper.png" alt="Paper">
+            </button>
+            <button class="choice-btn" id="scissors">
+                <img src="https://img.icons8.com/ios-filled/100/000000/scissors.png" alt="Scissors">
+            </button>
+        </div>
+        
+        <div class="computer-choice" id="choices-display">
+            <p>Player 1: <span id="player1-choice"></span></p>
+            <p id="player2-choice-display">Computer: <span id="player2-choice"></span></p>
+        </div>
+        
+        <div class="game-controls">
+            <button id="reset-btn">Reset Game</button>
+            <button id="change-mode-btn">Change Mode</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.4.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
